@@ -1,0 +1,9 @@
+{
+  "name": "Krebs Cycle Quest",
+  "short_name": "KrebsCycle",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffcc00",
+  "description": "Interactive game for learning the Krebs Cycle."
+}
